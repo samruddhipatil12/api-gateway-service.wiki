@@ -23,6 +23,7 @@
  
     ### Here's how routings works : 
     
-    1. Receive Request: When a client sends a request to your API, it first hits the API Gateway.
+    1. Receive Request : When client send request to your API , it first hits the API Gateway.
+    2. Inspect the Request : 
     
 
