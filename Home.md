@@ -13,6 +13,8 @@
 
    * It will helps to route the services.
    * It needed many times for aggregation of data.
-We need an API Gateway because it acts like a smart bouncer for our web applications. Just like a bouncer controls who gets into a club, an API Gateway manages who gets access to our web services. It's like a gatekeeper that ensures only the right people and applications can use our APIs.
-
-Without an API Gateway, managing access to multiple APIs becomes chaotic and risky. It helps us keep things organized, secure, and running smoothly by handling tasks like authentication, rate limiting, and routing requests to the right places. So, it's like having a helpful assistant that makes sure everything works properly behind the scenes.
+   * We need an API Gateway because it acts like a smart bouncer for our web applications. Just like a bouncer controls who gets into a club, an API 
+     Gateway manages who gets access to our web services. It's like a gatekeeper that ensures only the right people and applications can use our APIs.
+   * Without an API Gateway, managing access to multiple APIs becomes chaotic and risky. 
+   * It helps us keep things organized, secure, and running smoothly by handling tasks like authentication, rate limiting, and routing requests to the 
+     right places. So, it's like having a helpful assistant that makes sure everything works properly behind the scenes.
