@@ -23,6 +23,7 @@
  
     * Think of API Gateway as a traffic cop for our API request. It sits between our clients (like web browser , mobile apps or other service) and 
       backend services. Its job to receive incoming request and send them to the appropriate backend service based on predefined rules. 
+
     ### Here's how routing works:
 
    ###  1. Receive Request: When a client sends a request to your API, it first hits the API Gateway.
