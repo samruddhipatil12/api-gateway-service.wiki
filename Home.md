@@ -21,8 +21,7 @@
 
 ## 3. ⁠How it can be implemented for routing 
  
-    * Think of API Gateway as a traffic cop for your API requests. It sits between your clients (like web browsers, mobile apps, or other services) and 
-      your backend services. Its job is to receive incoming requests and send them to the appropriate backend service based on predefined rules.
+    *Think of API Gateway as a traffic cop for our API request. It sits between our clients (like web browsers, mobile apps, or other services) and backend services. Its job is to receive incoming requests and send them to the appropriate backend service based on predefined rules.
 
     ### Here's how routing works:
 
