@@ -21,9 +21,3 @@
 
 ## 3. ⁠How it can be implemented for routing 
  
-    ### Here's how routings works : 
-    
-    1. Receive Request : When client send request to your API , it first hits the API Gateway.
-    2. Inspect the Request : 
-    
-
